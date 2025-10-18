@@ -1,0 +1,14 @@
+
+# Apos criar o repositorio 'calculator' no GitHub, execute:
+
+# 1. Conectar ao repositorio remoto
+git remote add origin https://github.com/SEU_USUARIO/calculator.git
+
+# 2. Renomear branch para main
+git branch -M main
+
+# 3. Fazer upload dos arquivos
+git push -u origin main
+
+# 4. Verificar se funcionou
+# Acesse: https://github.com/SEU_USUARIO/calculator
