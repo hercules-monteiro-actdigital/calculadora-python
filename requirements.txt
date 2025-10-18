@@ -1,0 +1,14 @@
+# Calculadora Melhorada - Dependências
+# Este projeto usa apenas bibliotecas padrão do Python
+# Não são necessárias dependências externas
+
+# Python 3.6+ é necessário
+# Bibliotecas utilizadas (já incluídas no Python):
+# - os (sistema operacional)
+# - sys (sistema)
+# - math (operações matemáticas - implícita)
+
+# Para desenvolvimento (opcional):
+# pytest>=6.0.0  # Para testes automatizados
+# black>=21.0.0   # Para formatação de código
+# flake8>=3.8.0   # Para análise de código
